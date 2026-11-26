@@ -1,0 +1,28 @@
+/* ===== মোবাইল ফার্স্ট ===== */
+.banner {
+  width: 100%;
+}
+
+.banner_img {
+  width: 100%;
+  position: relative;
+  height: 180px;
+}
+
+@media screen and (min-width: 48em) {
+  .banner_img {
+    height: 200px;
+  }
+}
+
+@media screen and (min-width: 64em) {
+  .banner_img {
+    height: 250px;
+  }
+}
+
+@media screen and (min-width: 90em) {
+  .banner_img {
+    height: 450px;
+  }
+}
