@@ -1,3 +1,4 @@
+<<<<<<< HEAD
  NFT maketplace NOTE:
  =======================
  try running some of the following tasks:
@@ -32,3 +33,25 @@ dev server after changing environment values.
 
 The app sends both NFT images and metadata through `/api/pinata/upload`; the
 Pinata gateway is configured for Next.js image previews. Never commit `.env.local`.
+=======
+# Full-Stack NFT Marketplace
+
+This repository contains the NFT marketplace frontend and its Hardhat smart-contract project.
+
+## Project folders
+
+- `nft-frontend/` — Next.js frontend.
+- `nftMarketplace-starter-file-main/` — Hardhat project, Solidity contracts, and its accompanying app files.
+
+Install dependencies from the folder you intend to work in:
+
+```bash
+cd nft-frontend
+npm install
+```
+
+```bash
+cd nftMarketplace-starter-file-main
+npm install
+```
+>>>>>>> de28786a3abd4416629ec88bb59906a8ff77e7ee

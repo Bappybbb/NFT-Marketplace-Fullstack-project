@@ -1,3 +1,9 @@
+<<<<<<< HEAD
 install hardhat
 >npx hardhat init
 npm i hardhat
+=======
+for Frontend
+----------------
+npx create-next-app
+>>>>>>> de28786a3abd4416629ec88bb59906a8ff77e7ee
